@@ -327,7 +327,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/58/c3/9dec1603fb0ee2bbd
 
 [[package]]
 name = "dbt-databricks-project"
-version = "1.2.1"
+version = "1.2.2"
 source = { editable = "." }
 dependencies = [
     { name = "dbt" },
