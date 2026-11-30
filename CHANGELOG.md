@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.2](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.1...v1.2.2) (2026-11-30)
+
+
+### ⚙️ Maintenance
+
+* **databricks:** use dbt v2 in job environment ([#73](https://github.com/dede0610/project-platform-dbt-databricks/issues/73)) ([dc0e51e](https://github.com/dede0610/project-platform-dbt-databricks/commit/dc0e51e68341356394c94fb61276f9081513408d))
+* **deps:** upgrade dbt from v1 to v2 ([#53](https://github.com/dede0610/project-platform-dbt-databricks/issues/53)) ([5343f31](https://github.com/dede0610/project-platform-dbt-databricks/commit/5343f3142de50f657b9d7ad97e30230c0a1e7df6))
+
 ## [1.2.1](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.0...v1.2.1) (2026-11-22)
 
 
