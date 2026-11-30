@@ -23,7 +23,7 @@ The project explores:
 - Unity Catalog
 - Databricks Asset Bundles
 - Lakeflow Jobs
-- dbt Core 1.12.5
+- dbt 2.0.13
 - Visual Studio Code (GitHub Codespace)
 - Pre-commit
 - Commitizen
