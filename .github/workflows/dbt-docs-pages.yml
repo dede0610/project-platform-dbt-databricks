@@ -43,12 +43,7 @@ jobs:
         env:
           DATABRICKS_CLIENT_ID: ${{ secrets.DATABRICKS_DOCS_CLIENT_ID }}
           DATABRICKS_CLIENT_SECRET: ${{ secrets.DATABRICKS_DOCS_CLIENT_SECRET }}
-        run: uv run dbt docs generate --project-dir src --profiles-dir .dbt --target prd
-
-      - name: Stage public documentation files
-        run: |
-          mkdir -p _site
-          cp src/target/index.html src/target/manifest.json src/target/catalog.json _site/
+        run: uv run dbt docs generate --project-dir src --profiles-dir .dbt --target prd --target-path src/target --output-dir _site
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
