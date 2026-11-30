@@ -48,6 +48,5 @@ with
     )
 
 select *
-from
-    joined
-    -- where customer_name like 'K%'
+from joined
+where upper(customer_name) like 'K%'
