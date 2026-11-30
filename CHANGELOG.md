@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.3](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.2...v1.2.3) (2026-11-30)
+
+
+### 🐛 Bug Fixes
+
+* publish generated dbt docs site ([#76](https://github.com/dede0610/project-platform-dbt-databricks/issues/76)) ([53c1f08](https://github.com/dede0610/project-platform-dbt-databricks/commit/53c1f0877af72ddbfbc3b4db880ace47aa86243e))
+
+
+### 📚 Documentation
+
+* update dbt version in README ([#74](https://github.com/dede0610/project-platform-dbt-databricks/issues/74)) ([8a44efe](https://github.com/dede0610/project-platform-dbt-databricks/commit/8a44efe7cc22796ed5463cc9bcc7f819bba1dfc3))
+
 ## [1.2.2](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.1...v1.2.2) (2026-11-30)
 
 
