@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.3...v1.3.0) (2026-12-03)
+
+
+### 🚀 New Features
+
+* filter customer mart to names starting with k ([#77](https://github.com/dede0610/project-platform-dbt-databricks/issues/77)) ([ae82af3](https://github.com/dede0610/project-platform-dbt-databricks/commit/ae82af3719010a6f988ec3728bc7bda3abb7cb5d))
+
 ## [1.2.3](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.2...v1.2.3) (2026-11-30)
 
 
