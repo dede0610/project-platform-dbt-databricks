@@ -354,7 +354,7 @@ dev = [
     { name = "prek", specifier = ">=0.5.6,<1.0.0" },
     { name = "ruff", specifier = ">=0.14.0,<1.0.0" },
     { name = "shandy-sqlfmt", extras = ["jinjafmt"], specifier = ">=0.28.0,<1.0.0" },
-    { name = "sqlfluff", extras = ["rs"], specifier = ">=4.0.0,<4.6.0" },
+    { name = "sqlfluff", extras = ["rs"], specifier = ">=4.0.0,<4.7.0" },
     { name = "ty", specifier = ">=0.0.91" },
 ]
 
@@ -664,7 +664,7 @@ jinjafmt = [
 
 [[package]]
 name = "sqlfluff"
-version = "4.5.0"
+version = "4.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chardet" },
@@ -679,9 +679,9 @@ dependencies = [
     { name = "tblib" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e6/37/6fa8831fad5ffda6e5d3c2629b4c9ed1a4e480b4d8c9f127f132463d6d75/sqlfluff-4.5.0.tar.gz", hash = "sha256:0b0d5b2cca03e7d138b8d899249fed5fa54083e407bbd161449c0b30f901b7b8", size = 1184615, upload-time = "2026-10-30T20:29:12.335Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/77/b7/b25e6d46d0d5df83f0d0a456d8df59cc299ece4c4a1aa6d9633037fc3e71/sqlfluff-4.6.0.tar.gz", hash = "sha256:a5531db24eed69908a1137e292bebad746c9cd63815c93ce7d90bfd293caa569", size = 1262190, upload-time = "2026-12-03T18:23:13.246Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f3/de/78c2f6d023a2dada127baf9a41a7186707d500de89947dd7259d33700bb2/sqlfluff-4.5.0-py3-none-any.whl", hash = "sha256:471a9abcad8061e36b69f711a6d89393241e30f9d1e0869f79965c0ae2c889c7", size = 1152828, upload-time = "2026-10-30T20:29:10.927Z" },
+    { url = "https://files.pythonhosted.org/packages/52/da/39bddb27df91823e00c5815fb9bdda1f2f37f4f3d8c641f89284cbd9258f/sqlfluff-4.6.0-py3-none-any.whl", hash = "sha256:90bec487c9ec18f63e48d9a93e8b24cd05a745a53871f5b1d1a319f2f9155e1c", size = 1221343, upload-time = "2026-12-03T18:23:11.912Z" },
 ]
 
 [package.optional-dependencies]
@@ -691,21 +691,21 @@ rs = [
 
 [[package]]
 name = "sqlfluffrs"
-version = "4.5.0"
+version = "4.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/69/66/3e916445b7f7cf60e05f2698dadf057cec2a88f0915f16ed507a3a34ac54/sqlfluffrs-4.5.0.tar.gz", hash = "sha256:46d0e9106d6abc4c8fab9977e5ceb1a703bd773665a3b23f0e398e67f423f041", size = 248976, upload-time = "2026-10-30T20:38:28.654Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/8a/65b801f4cef91fa9472bb689f13831dae988f0aeea002435f01ab09d84ca/sqlfluffrs-4.6.0.tar.gz", hash = "sha256:066825c6e62bfaf8f5d48245920853063fb465e851e85ae55500238dc108b6d4", size = 277512, upload-time = "2026-12-03T18:31:57.394Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6c/45/687d6f8af69d59cfc68ce8fc55ca83a6a42408de7f055f4cf2a729c262bd/sqlfluffrs-4.5.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:b65af3c4aff5c7fdce7dddf98dfc317dd9a1932fa05582f9b83ab316577c30d0", size = 4671250, upload-time = "2026-10-30T20:38:20.626Z" },
-    { url = "https://files.pythonhosted.org/packages/0d/04/62c7f6cf4cb1c94dbe6e1bc90aef3a3246f701542766cf1809eb046e3a10/sqlfluffrs-4.5.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:ae1379d4ce5c5a90612e134a56c7747fcb95d7e3e623e47c0f48dd09be59b240", size = 5366972, upload-time = "2026-10-30T20:38:19.218Z" },
-    { url = "https://files.pythonhosted.org/packages/bc/71/55109aabad639121de986b5076793b949a6c80cdc9d57da611ccad86f8c8/sqlfluffrs-4.5.0-cp310-abi3-manylinux1_i686.manylinux_2_5_i686.whl", hash = "sha256:83f4be98718d70bd1873a63e1b3407d05d7fae44fea4d563584fd84b4b87fedd", size = 4932389, upload-time = "2026-10-30T20:38:15.745Z" },
-    { url = "https://files.pythonhosted.org/packages/a2/03/7339e4f6b658ce9d07c43f821f3900d8018307846036144fe24a09c5a5e5/sqlfluffrs-4.5.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:048b0830dc9e1c191d9cf13c2233fc27e2763bf20cd46bfec84fddc9cbbd031a", size = 5637215, upload-time = "2026-10-30T20:38:12.373Z" },
-    { url = "https://files.pythonhosted.org/packages/31/35/e832de993ec4ca7d53f2d95af83201c7b55bb857f1565926110ce5e9751b/sqlfluffrs-4.5.0-cp310-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:bf8c8f9b42c20dbc37d8179cda09c117781d9de8e29c5099e99ba8e09bf2f2e5", size = 4618527, upload-time = "2026-10-30T20:38:14.158Z" },
-    { url = "https://files.pythonhosted.org/packages/61/07/2667f2e672931acb96d21a504b92a075c6a69603f1dc17ad7df7aaf281d6/sqlfluffrs-4.5.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4754e1f3c52de21cc23a65ba8aace464d36b09948680a7629d53c3dbdaeba7fc", size = 4967676, upload-time = "2026-10-30T20:38:17.423Z" },
-    { url = "https://files.pythonhosted.org/packages/f1/16/4953307356847b5cbdd9c0c414f764aac48ba6914aad0b40cc8c5af1c996/sqlfluffrs-4.5.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:f7b48e638ed5d145346f93eaab80d8bea0c31ea56cccf15f615d0c62babcb563", size = 5812343, upload-time = "2026-10-30T20:38:22.101Z" },
-    { url = "https://files.pythonhosted.org/packages/0b/35/a822a9e8b4e6edc0a442e712a6e9f706734440cab6af9dea5e0d1b71be8a/sqlfluffrs-4.5.0-cp310-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:d2d42ee9768f838caa9f0e4e1289837acdc03ae6e652e1d88bc8a942d892e13e", size = 4892619, upload-time = "2026-10-30T20:38:23.588Z" },
-    { url = "https://files.pythonhosted.org/packages/0d/bf/3e302db82adda6addc509a970bcdbd039e5057322db84bbc0573dbd99d3f/sqlfluffrs-4.5.0-cp310-abi3-musllinux_1_2_i686.whl", hash = "sha256:7f4fb2a9cb72ac55448e5c7001abe3f891eb6ca6e4355bfc0fa360a19f353582", size = 5044419, upload-time = "2026-10-30T20:38:25.121Z" },
-    { url = "https://files.pythonhosted.org/packages/47/46/adf24373984b258416ff2d93f722a4dd99391d326aae5046871d2b17d1b4/sqlfluffrs-4.5.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:299addd5d2be04861ce958cfd038d9ddc5dcf515cddbb773ed8e3edcdf445af4", size = 5255742, upload-time = "2026-10-30T20:38:27.157Z" },
-    { url = "https://files.pythonhosted.org/packages/20/b0/8eb4b1f35b27267fa10b963d6bce06adf2fabe2694944ce4cdbcdffdea6f/sqlfluffrs-4.5.0-cp310-abi3-win_amd64.whl", hash = "sha256:c8787b65781db5fc98b88124f2133822b8359a7331559eaf51e137d5da29d009", size = 4789424, upload-time = "2026-10-30T20:38:29.686Z" },
+    { url = "https://files.pythonhosted.org/packages/67/4e/fd57a6e401103d0805357853428a710773de7b054d6d89965500469e2f14/sqlfluffrs-4.6.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:0abe0c5c7d4ce5e257529003befc78eb63baa9e2a23b542a63ceea52232e12ef", size = 5035361, upload-time = "2026-12-03T18:31:48.338Z" },
+    { url = "https://files.pythonhosted.org/packages/72/fd/a9c1b756a79bc5490f7c85c36812ddfc8ab434b85bd8704901c8962c8b03/sqlfluffrs-4.6.0-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:40c0a927d14da2b3886455ae1322c085c069f3bdb91798899eb0e2a5c81fbaac", size = 5741714, upload-time = "2026-12-03T18:31:46.264Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/8e/b3a569cb158f7cbd83f76ed3f2773268431ef4323d15cdd7454ede17ebe5/sqlfluffrs-4.6.0-cp310-abi3-manylinux1_i686.manylinux_2_5_i686.whl", hash = "sha256:cec46120995b8feb2226e7812861e8ef84755474618665f997efd7f18355f59b", size = 5322826, upload-time = "2026-12-03T18:31:42.223Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/d9/243427a4394123ecb00f56ef8bad9fdd2496788f5c2d2ca496aaf9064d2c/sqlfluffrs-4.6.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:33983dc75f6611de56599f17e5ce84faafa3313cc1f07bf8468f676435bbae05", size = 6020310, upload-time = "2026-12-03T18:31:37.971Z" },
+    { url = "https://files.pythonhosted.org/packages/83/67/919d6653936eaee9a4be9ed13bbcb51d27585840cfa4f429a1fe5c844266/sqlfluffrs-4.6.0-cp310-abi3-manylinux2014_armv7l.manylinux_2_17_armv7l.whl", hash = "sha256:4d299a152807d86514cae2e075e8f534a9f12e46a94a974d7c8854011141ca8f", size = 4951681, upload-time = "2026-12-03T18:31:40.294Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/f1/6ebe70619ae3886b4fc4436452e89638ba6993fca12bc24e68c1990e8a81/sqlfluffrs-4.6.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:470b2f237cf9b24f3f6ce4a5d9f12b9fae86733b76afdccd80c69754948c549d", size = 5333749, upload-time = "2026-12-03T18:31:44.261Z" },
+    { url = "https://files.pythonhosted.org/packages/72/38/3b393cc3659549e8725dd887f577e064fb83080b5fbdeffbe4189bd69702/sqlfluffrs-4.6.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:ca415042d8e94a69047ff51f9c228df6745197f3ade518d5b7ed7bcc05ce687b", size = 6197475, upload-time = "2026-12-03T18:31:50.312Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/31/1a83fbcb5788ca8cd62bd524f94e9cc985560497e327dcb80d5264b17a71/sqlfluffrs-4.6.0-cp310-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:cebf0dd88365738b6238ba68007fc61b7bc9acb2ee34a7adee6926f3dbe8f8a7", size = 5230166, upload-time = "2026-12-03T18:31:52.283Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/1e/08dea63560b04cfe7aed4e5060830182afde9a20359b6deb9bf431f72729/sqlfluffrs-4.6.0-cp310-abi3-musllinux_1_2_i686.whl", hash = "sha256:b65d3ef8465f15a006f5d338ad8054396d6d79970f2cfd5f08911dfd35066e76", size = 5409670, upload-time = "2026-12-03T18:31:53.977Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/d6/d50a00df9844d903536fd493aaf676c09c15d38fc97738ddac112fb7c49b/sqlfluffrs-4.6.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:198ea771c21fced2dc969e5e7d92c74ffe935ea518c979534206bb3edcaee310", size = 5627331, upload-time = "2026-12-03T18:31:55.693Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/6c/ac7d6a8c31f6bc5606db705d9b21726dc619015d18fb36b667e64fa21c90/sqlfluffrs-4.6.0-cp310-abi3-win_amd64.whl", hash = "sha256:05432adde3359f1c5e9f16ee36a55deaea9453bad7e1e799efaf15f4afbd9a5a", size = 5164680, upload-time = "2026-12-03T18:31:58.81Z" },
 ]
 
 [[package]]
