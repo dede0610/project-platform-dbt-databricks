@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.1](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.3.0...v1.3.1) (2026-12-15)
+
+
+### ⚙️ Maintenance
+
+* **deps:** bump dbt from 2.0.13 to 2.0.14 in the runtime-dependencies group ([#81](https://github.com/dede0610/project-platform-dbt-databricks/issues/81)) ([bbc5c69](https://github.com/dede0610/project-platform-dbt-databricks/commit/bbc5c69823d677b989e97ade0d09978b8912b71d))
+* **deps:** roll back dbt to 2.0.13 ([#88](https://github.com/dede0610/project-platform-dbt-databricks/issues/88)) ([0f0b3bb](https://github.com/dede0610/project-platform-dbt-databricks/commit/0f0b3bb67d40e8d4e30db0324bed6dfc6ae1ffed))
+
 ## [1.3.0](https://github.com/dede0610/project-platform-dbt-databricks/compare/v1.2.3...v1.3.0) (2026-12-03)
 
 
