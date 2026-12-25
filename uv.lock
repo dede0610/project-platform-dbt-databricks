@@ -318,12 +318,12 @@ wheels = [
 
 [[package]]
 name = "dbt"
-version = "2.0.13"
+version = "2.0.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mashumaro", extra = ["msgpack"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/58/c3/9dec1603fb0ee2bbda80d65785448f48de0f9b916575ce91eca376570540/dbt-2.0.13.tar.gz", hash = "sha256:e874f7eef50ef7e5f5443e443ced2ce319987c780f838f9e4055d6b105d290f6", size = 3292, upload-time = "2026-11-24T19:29:26.536Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/d2/bab77a03410ac5d42a6d119a3ca5c2e84fa7363620c84c87e0daa842c841/dbt-2.0.20.tar.gz", hash = "sha256:ed03b317835f0ea1cecaa2d48f9d8c911affe4d6e5ae24d3041a3a267bac0442", size = 3332, upload-time = "2026-12-15T00:16:12.273Z" }
 
 [[package]]
 name = "dbt-databricks-project"
